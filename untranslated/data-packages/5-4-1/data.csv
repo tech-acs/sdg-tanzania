@@ -1,0 +1,19 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPD,834,F,Y_GE15,PT,2025-03-13T00:00:00,2006,17.08333
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPD,834,F,Y_GE5,PT,2025-03-13T00:00:00,2014,14.72222
+2014,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPD,834,F,Y_GE5,PT,2025-03-13T00:00:00,2014,16.45833
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPD,834,M,Y_GE15,PT,2025-03-13T00:00:00,2006,4.58333
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPD,834,M,Y_GE5,PT,2025-03-13T00:00:00,2014,5.0
+2014,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPD,834,M,Y_GE5,PT,2025-03-13T00:00:00,2014,4.23611
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDCW,834,F,Y_GE15,PT,2025-03-13T00:00:00,2006,2.91667
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDCW,834,F,Y_GE5,PT,2025-03-13T00:00:00,2014,2.43056
+2014,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDCW,834,F,Y_GE5,PT,2025-03-13T00:00:00,2014,2.84722
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDCW,834,M,Y_GE15,PT,2025-03-13T00:00:00,2006,0.83333
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDCW,834,M,Y_GE5,PT,2025-03-13T00:00:00,2014,0.76389
+2014,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDCW,834,M,Y_GE5,PT,2025-03-13T00:00:00,2014,0.625
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDDC,834,F,Y_GE15,PT,2025-03-13T00:00:00,2006,14.16667
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDDC,834,F,Y_GE5,PT,2025-03-13T00:00:00,2014,12.29167
+2014,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDDC,834,F,Y_GE5,PT,2025-03-13T00:00:00,2014,13.61111
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDDC,834,M,Y_GE15,PT,2025-03-13T00:00:00,2006,3.75
+2006,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDDC,834,M,Y_GE5,PT,2025-03-13T00:00:00,2014,4.23611
+2014,A,0,Calculated by UNSD based on available country data from the Integrated Labour Force Survey - Time Use Survey Module to apply ICATUS.,SL_DOM_TSPDDC,834,M,Y_GE5,PT,2025-03-13T00:00:00,2014,3.61111

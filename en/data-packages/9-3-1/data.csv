@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2018,A,0,Value added at factor costs; Number of employees in small-scale industries 1-19,Tanzania National Bureau of Statistics,NV_IND_SSIS,834,ISIC4_C,PT,2025-03-26T00:00:00,2021,10.33
+2019,A,0,Value added at factor costs; Number of employees in small-scale industries 1-19,Tanzania National Bureau of Statistics,NV_IND_SSIS,834,ISIC4_C,PT,2025-03-26T00:00:00,2021,10.33
+2020,A,0,Value added at factor costs; Number of employees in small-scale industries 1-19,Tanzania National Bureau of Statistics,NV_IND_SSIS,834,ISIC4_C,PT,2025-03-26T00:00:00,2021,10.33
+2021,A,0,Value added at factor costs; Number of employees in small-scale industries 1-19,Tanzania National Bureau of Statistics,NV_IND_SSIS,834,ISIC4_C,PT,2025-03-26T00:00:00,2021,10.32
+2018,A,0,Value added at factor costs; Number of employees in small-scale industries 1-19,Tanzania National Bureau of Statistics,NV_IND_SSIS_NC,834,ISIC4_C,PT,2025-03-26T00:00:00,2021,10.33
+2019,A,0,Value added at factor costs; Number of employees in small-scale industries 1-19,Tanzania National Bureau of Statistics,NV_IND_SSIS_NC,834,ISIC4_C,PT,2025-03-26T00:00:00,2021,10.33
+2020,A,0,Value added at factor costs; Number of employees in small-scale industries 1-19,Tanzania National Bureau of Statistics,NV_IND_SSIS_NC,834,ISIC4_C,PT,2025-03-26T00:00:00,2021,10.33
+2021,A,0,Value added at factor costs; Number of employees in small-scale industries 1-19,Tanzania National Bureau of Statistics,NV_IND_SSIS_NC,834,ISIC4_C,PT,2025-03-26T00:00:00,2021,10.32

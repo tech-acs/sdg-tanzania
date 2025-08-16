@@ -1,0 +1,30 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2004,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,19.49264
+2005,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,18.14314
+2006,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,15.01507
+2007,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,19.44923
+2008,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,18.94047
+2009,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,17.68234
+2010,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,18.33044
+2011,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,17.61824
+2012,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,16.87874
+2013,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,19.11519
+2014,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,17.37977
+2015,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,17.63455
+2016,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,17.20423
+2017,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,24.39654
+2018,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,20.50494
+2019,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,14.29211
+2020,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,13.62856
+2021,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,13.53701
+2022,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,14.33211
+2023,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,13.70424
+2024,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,834,PT,2025-03-14T00:00:00,2024,,13.4081
+2017,A,0,IMF,SG_XPD_EDUC,834,PT,2025-03-26T00:00:00,2018,Budgetary Central Government Sector,17.48913965
+2018,A,0,IMF,SG_XPD_EDUC,834,PT,2025-03-26T00:00:00,2018,Budgetary Central Government Sector,19.56011967
+2017,A,0,IMF,SG_XPD_ESSRV,834,PT,2025-03-26T00:00:00,2018,Budgetary Central Government Sector,22.53237298
+2018,A,0,IMF,SG_XPD_ESSRV,834,PT,2025-03-26T00:00:00,2018,Budgetary Central Government Sector,26.49688892
+2017,A,0,IMF,SG_XPD_HLTH,834,PT,2025-03-26T00:00:00,2018,Budgetary Central Government Sector,4.74177322
+2018,A,0,IMF,SG_XPD_HLTH,834,PT,2025-03-26T00:00:00,2018,Budgetary Central Government Sector,6.119522415
+2017,A,0,IMF,SG_XPD_PROT,834,PT,2025-03-26T00:00:00,2018,Budgetary Central Government Sector,0.301460109
+2018,A,0,IMF,SG_XPD_PROT,834,PT,2025-03-26T00:00:00,2018,Budgetary Central Government Sector,0.817246838
